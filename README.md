@@ -225,6 +225,6 @@ On macOS/Linux, activate the virtual environment with `source .venv/bin/activate
 
 ## Author
 
-- **Name:** [YOUR_NAME]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
+- **Name:** Adyasa Anusaya Samal
+- **GitHub:** https://github.com/samaladyasa/sales_data_analysis
+- **LinkedIn:** https://lnkd.in/p/gJhEGpCa
