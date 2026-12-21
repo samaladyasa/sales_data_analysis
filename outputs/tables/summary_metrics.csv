@@ -1,0 +1,9 @@
+Metric,Value
+total_revenue,2260280.01
+total_units,26899.0
+total_orders,16952.0
+avg_line_item_sale,115.15
+median_line_item_sale,69.98
+p90_line_item_sale,249.99
+avg_order_value,133.33
+high_value_share_pct,39.14

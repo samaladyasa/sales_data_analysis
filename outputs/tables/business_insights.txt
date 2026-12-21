@@ -1,0 +1,6 @@
+- Total revenue reached $2,260,280.01 across 16,952 unique orders and 26,899 units sold (average order value: $133.33).
+- Strong Q4 seasonality: Dec was the best month at $360,440.69, while Jan was the lowest at $120,116.00. November and December together brought in $643,880.14 (28.5% of annual revenue).
+- Austin, TX led all markets with $331,098.09 in sales (14.6% of total revenue) across 2,503 orders.
+- 27-Inch 4K Monitor delivered the highest revenue at $531,226.02 (1,398 units), while Braided USB-C Cable led unit volume with 4,807 units sold.
+- Order activity peaked at 12:00 (1,366 orders), with top traffic hours at 12:00, 19:00, 11:00. Scheduling ad campaigns just before 11:00 and 18:00 targets both daily peaks.
+- The most frequent product bundle was 'Braided USB-C Cable + Fast Wireless Charger' (705 co-occurrences), indicating a strong cross-sell opportunity.
