@@ -1,11 +1,13 @@
 # Sales Data Analysis Using Python
 
+**Codomax Digital Solutions — AI/ML Internship (Task 2)**
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-3.0-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-1.26-013243?style=flat&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.10-11557C?style=flat)
 
-I built this project to analyze a full year of retail electronics and office tech sales across 12 monthly CSV files. Starting from 20,199 raw rows containing missing values, repeated headers, duplicates, and invalid types, I implemented a reproducible cleaning, feature engineering, and visualization pipeline in Python to uncover seasonal trends, regional performance, pricing dynamics, peak shopping hours, and cross-sell product bundles.
+I built this project as **Task 2 of the AI/ML Internship at Codomax Digital Solutions** to analyze a full year of retail electronics and office tech sales across 12 monthly CSV files. Starting from 20,199 raw rows containing missing values, repeated headers, duplicates, and invalid types, I implemented a reproducible cleaning, feature engineering, and visualization pipeline in Python to uncover seasonal trends, regional performance, pricing dynamics, peak shopping hours, and cross-sell product bundles.
 
 ## Objectives
 
@@ -99,7 +101,6 @@ sales-data-analysis/
 │   ├── analysis.py
 │   └── generate_data.py
 ├── .gitignore
-├── linkedin_post.txt
 ├── README.md
 └── requirements.txt
 ```
