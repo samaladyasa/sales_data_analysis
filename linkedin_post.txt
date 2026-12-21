@@ -1,0 +1,15 @@
+I just wrapped up my Week 2 portfolio project: Sales Data Analysis Using Python. 📊
+
+I built an end-to-end pipeline using Python, Pandas, NumPy, and Matplotlib to combine and clean 12 monthly sales CSV files (20,199 raw rows down to 19,629 valid records) and answer practical business questions through charts and summary tables.
+
+Three insights stood out from the numbers:
+1. Q4 seasonality is huge: December hit $360,440.69 (our best month), and November plus December together drove 28.5% of the $2.26M annual revenue.
+2. Volume and revenue tell different stories: Braided USB-C Cables led in units sold (4,807), while 27-Inch 4K Monitors led in revenue ($531,226.02).
+3. Customer traffic peaks twice daily—at 12:00 (1,366 orders) and 19:00 (1,349 orders)—making just before 11:00 and 18:00 ideal windows for ad spend.
+
+The biggest takeaway for me was how much messy real-world formatting (repeated headers, missing fields, and mixed types) affects downstream metrics if you skip thorough validation.
+
+Check out the full code and charts on GitHub: [GITHUB_LINK]
+I would appreciate any feedback or suggestions! 💡
+
+#DataAnalysis #Python #Pandas #Matplotlib #DataAnalytics #PortfolioProject
